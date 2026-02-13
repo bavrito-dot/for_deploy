@@ -55,7 +55,7 @@
   },
   "homepage": "https://github.com/emirotin/node-template#readme",
   "dependencies": {
-    "express": "^4.17.1",
+    "express": "^4.22.1",
     "nanoid": "^3.1.10",
     "nunjucks": "^3.2.1"
   }
